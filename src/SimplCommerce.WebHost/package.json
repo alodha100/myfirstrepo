@@ -11,7 +11,7 @@
   "devDependencies": {
     "gulp": "^4.0.2",
     "gulp-clean": "^0.4.0",
-    "glob": "^7.1.4"
+    "glob": "^14.0.6"
   },
   "repository": {
     "type": "git",
